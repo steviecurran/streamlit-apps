@@ -1,4 +1,4 @@
-# #Streamlit Apps
+## Streamlit Apps
 
 Compilation of links to the Streamlit apps in the other repositories
 
