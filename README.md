@@ -2,10 +2,12 @@
 
 Compilation of links to the Streamlit apps in the other repositories
 
-[A/B Testing Toolkit](https://github.com/steviecurran/ab-testing-toolkit)
+[A/B Testing Toolkit](https://ab-testing-toolkit.streamlit.app)
 
-[Battery Health Workbench](https://github.com/steviecurran/battery-health-ml-workbench)
+[Battery Health Workbench](https://battery-health-ml-workbench.streamlit.app)
 
-[SQL to Pandas Workbench](https://github.com/steviecurran/sql-to-pandas-toolkit)
+[Departmental Demographic Explorer](https://department-demographics.streamlit.app)
 
-[Time Series Toolkit](https://github.com/steviecurran/time-series-toolkit)
+[SQL to Pandas Workbench](https://sql-to-pandas-toolkit.streamlit.app)
+
+[Time Series Toolkit](https://time-series-toolkit.streamlit.app)
