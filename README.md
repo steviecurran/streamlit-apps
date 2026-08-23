@@ -8,6 +8,8 @@ Compilation of links to the Streamlit apps in the other repositories
 
 [Departmental Demographic Explorer](https://department-demographics.streamlit.app)
 
+[Fraud Detection and Rare-Event Classification Workbench](https://fraud-detection-workbench.streamlit.app)
+
 [SQL to Pandas Workbench](https://sql-to-pandas-toolkit.streamlit.app)
 
 [Time Series Toolkit](https://time-series-toolkit.streamlit.app)
