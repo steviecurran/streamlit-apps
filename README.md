@@ -6,6 +6,8 @@ Compilation of links to the Streamlit apps in the other repositories
 
 [Battery Health Workbench](https://battery-health-ml-workbench.streamlit.app)
 
+[Binary Classification Workbench](https://binary-classification-workbench.streamlit.app)
+
 [Departmental Demographic Explorer](https://department-demographics.streamlit.app)
 
 [Fraud Detection and Rare-Event Classification Workbench](https://fraud-detection-workbench.streamlit.app)
