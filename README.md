@@ -6,6 +6,8 @@ Compilation of links to the Streamlit apps in the other repositories
 
 [Battery Health Workbench](https://battery-health-ml-workbench.streamlit.app)
 
+[Beer Reviews Analytics](https://beer-review-analytics.streamlit.app)
+
 [Binary Classification Workbench](https://binary-classification-workbench.streamlit.app)
 
 [Clustering & Segmentation Workbench](https://clustering-segmentation.streamlit.app)
