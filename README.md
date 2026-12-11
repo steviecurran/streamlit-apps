@@ -1,4 +1,5 @@
-## Interactive Data Science, Statistics & Physics Apps
+
+![Streamlit Apps: interactive Python tools for statistics, machine learning, data analysis and physics](docs/streamlit-apps-banner.png)
 
 A collection of interactive web applications built with Python and Streamlit designed for applied data analysis, statistical hypothesis testing, machine learning workflows, and STEM education.
 Each app provides a hands-on environment to explore concepts visually—ranging from A/B testing, classification, and time-series forecasting to interactive space physics simulations.
