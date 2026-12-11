@@ -1,6 +1,8 @@
-## Streamlit Apps
+## Interactive Data Science, Statistics & Physics Apps
 
-Compilation of links to the Streamlit apps in the other repositories
+A collection of interactive web applications built with Python and Streamlit designed for applied data analysis, statistical hypothesis testing, machine learning workflows, and STEM education.
+Each app provides a hands-on environment to explore concepts visually—ranging from A/B testing, classification, and time-series forecasting to interactive space physics simulations.
+
 
 [A/B Testing Toolkit](https://ab-testing-toolkit.streamlit.app)
 
