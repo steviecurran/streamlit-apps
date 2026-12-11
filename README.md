@@ -18,6 +18,8 @@ Each app provides a hands-on environment to explore concepts visually—ranging 
 
 [Fraud Detection and Rare-Event Classification Workbench](https://fraud-detection-workbench.streamlit.app)
 
+[Space Physics Simulator](https://space-physics-sim.streamlit.app)
+
 [SQL to Pandas Workbench](https://sql-to-pandas-toolkit.streamlit.app)
 
 [Time Series Toolkit](https://time-series-toolkit.streamlit.app)
